@@ -1,0 +1,144 @@
+.detail-page {
+  padding: 30px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-badge {
+  background: #2563eb;
+  padding: 8px 14px;
+  border-radius: 20px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.tabs button {
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  background: #1e293b;
+  color: white;
+  border-radius: 8px;
+}
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 120px;
+  margin-bottom: 15px;
+  padding: 12px;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.primary-btn {
+  margin: 6px 0 0 0;
+  padding: 12px 18px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.timeline-item {
+  margin-top: 15px;
+  padding: 15px;
+  background: #0f172a;
+  border-radius: 8px;
+}
+
+.comment-box {
+  margin-top: 15px;
+  padding: 15px;
+  background: #0f172a;
+  border-radius: 8px;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+.card input,
+.card textarea,
+.card select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.access-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.access-row input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.access-row button {
+  min-width: 120px;
+}
+
+.history-item {
+  margin-top: 15px;
+  padding: 15px;
+  background: #0f172a;
+  border-radius: 8px;
+  border-left: 4px solid #2563eb;
+}
+
+.success-banner {
+  background: #166534;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.access-banner {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.access-banner.success {
+  background: #166534;
+  color: white;
+}
+
+.access-banner.error {
+  background: #991b1b;
+  color: white;
+}

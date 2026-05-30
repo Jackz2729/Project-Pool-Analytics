@@ -1,0 +1,58 @@
+.hero-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.hero-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hero-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.hero-button.secondary {
+  background: transparent;
+  color: white;
+  border: 1px solid #475569;
+}
+
+.hero-button.secondary:hover {
+  background: #1e293b;
+  border-color: #64748b;
+  transform: translateY(-2px);
+}
+
+.top-rated-section {
+  margin-top: 30px;
+}
+
+.top-rated-section h2 {
+  margin-bottom: 15px;
+}
+
+.top-project-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.top-project-rank {
+  font-size: 20px;
+  font-weight: bold;
+  color: #facc15;
+  margin-bottom: 8px;
+}

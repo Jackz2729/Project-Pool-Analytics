@@ -1,0 +1,72 @@
+.submit-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.submit-card {
+  width: 800px;
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 25px;
+  border: 1px solid #334155;
+}
+
+.submit-card h1 {
+  margin-bottom: 20px;
+}
+
+.submit-card input,
+.submit-card textarea {
+  width: 100%;
+  padding: 12px;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.submit-card textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.submit-card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.submit-card button:hover {
+  background: #1d4ed8;
+}
+
+.required {
+  color: #ef4444;
+}
+
+.submit-card select {
+  width: 100%;
+  padding: 12px;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.field {
+  flex: 1;
+}
